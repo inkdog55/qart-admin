@@ -1,0 +1,123 @@
+.section-header {
+  width: 100%;
+  min-width: 1920rem;
+  background: none;
+  border-top: 1rem solid #e0e0e0;
+  border-bottom: 1rem solid #e0e0e0;
+
+  position: relative;
+  z-index: 0;
+}
+.section-header .container {
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+}
+.section-header-container {
+  height: 100%;
+  width: 1378rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+.section-header h3 {
+  display: flex;
+  align-items: center;
+  height: 102rem;
+  width: 100%;
+  text-align: left;
+
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 36rem;
+  line-height: 42rem;
+
+  color: #000000;
+  padding-left: 49rem;
+  box-sizing: border-box;
+}
+.section-header-list {
+  border-top: 1rem solid #e0e0e0;
+  height: 81rem;
+  box-sizing: border-box;
+  padding: 0 49rem;
+
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 49rem;
+}
+.section-header-list > div {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.section-header--item {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24rem;
+  line-height: 33rem;
+
+  color: #828282;
+
+  padding-right: 80rem;
+  cursor: pointer;
+}
+.section-header--item .active {
+  font-weight: 700;
+  color: #333333;
+}
+@media (max-width: 480px) {
+  .section-header {
+    width: 100%;
+    min-width: 360rem;
+    background: #fbfbfb;
+    border-top: 1rem solid #f2f2f2;
+    border-bottom: 1rem solid #f2f2f2;
+  }
+  .section-header .container {
+    border: none;
+  }
+  .section-header-container {
+    width: 360rem;
+  }
+  .section-header h3 {
+    height: 51rem;
+
+    font-weight: 700;
+    font-size: 16rem;
+    line-height: 19rem;
+
+    padding-left: 20rem;
+    box-sizing: border-box;
+  }
+  .section-header-list {
+    border-top: 1rem solid #f2f2f2;
+    height: 38rem;
+    padding: 0 24rem;
+
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  .section-header--item {
+    font-size: 10rem;
+    line-height: 14rem;
+
+    padding-right: 20rem;
+  }
+  .section-header--item .active {
+    font-weight: 700;
+    color: #333333;
+  }
+}

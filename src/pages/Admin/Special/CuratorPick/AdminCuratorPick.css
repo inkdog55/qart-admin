@@ -1,0 +1,45 @@
+.admin-platformq .admin-table-header li:first-child,
+.admin-platformq .admin-table-item li:first-child {
+  width: 200px;
+}
+.admin-platformq .admin-table-header li:nth-child(2),
+.admin-platformq .admin-table-item li:nth-child(2) {
+  width: 400px;
+}
+.admin-platformq .admin-table-header li:nth-child(3),
+.admin-platformq .admin-table-item li:nth-child(3) {
+  width: 300px;
+}
+
+.admin-platformq .admin-table-header li:nth-child(4),
+.admin-platformq .admin-table-item li:nth-child(4) {
+  width: 350px;
+}
+.admin-platformq .admin-table-header li:nth-child(5),
+.admin-platformq .admin-table-item li:nth-child(5) {
+  width: 300px;
+}
+
+
+/*.admin-platformq .admin-table-header li:first-child,*/
+/*.admin-platformq .admin-table-item li:first-child {*/
+/*  width: 200px;*/
+/*}*/
+/*.admin-platformq .admin-table-header li:nth-child(2),*/
+/*.admin-platformq .admin-table-item li:nth-child(2) {*/
+/*  width: 500px;*/
+/*}*/
+/*.admin-platformq .admin-table-header li:nth-child(3),*/
+/*.admin-platformq .admin-table-item li:nth-child(3) {*/
+/*  width: 400px;*/
+/*}*/
+
+/*.admin-platformq .admin-table-header li:nth-child(4),*/
+/*.admin-platformq .admin-table-item li:nth-child(4) {*/
+/*  width: 200px;*/
+/*}*/
+/*.admin-platformq .admin-table-header li:nth-child(5),*/
+/*.admin-platformq .admin-table-item li:nth-child(5) {*/
+/*  width: 300px;*/
+/*}*/
+

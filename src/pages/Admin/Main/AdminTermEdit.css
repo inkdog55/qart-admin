@@ -1,0 +1,214 @@
+.admin-term-edit .admin-term-c-item {
+  /* height: 798px; */
+  height: 100%;
+
+  margin-bottom: 33px;
+}
+.admin-term-c-item > p {
+  width: 100%;
+  height: 100%;
+  overflow: scroll;
+  -webkit-line-clamp: inherit;
+}
+
+.admin-term-c-item > textarea {
+  padding: 34px 20px;
+  gap: 10px;
+
+  /*width: 1353px;*/
+  /*height: 335px;*/
+
+  width: 100%;
+  height: 100%;
+
+  overflow: scroll;
+  -webkit-line-clamp: inherit;
+
+  background: #ffffff;
+  /* Gray 4 */
+
+  border: 1px solid #bdbdbd;
+  border-radius: 8px;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #000000;
+
+  box-sizing: border-box;
+
+  resize: none;
+  outline: none;
+}
+
+
+.terms-ql-edit {
+  padding-left: 86px;
+  padding-right: 124px;
+  width: calc(1670px - 248px);
+}
+.terms-ql-edit--content {
+  margin-top: 66px;
+  margin-bottom: 56px;
+  width: 100%;
+  height: auto;
+
+  background: #ffffff;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+
+  box-sizing: border-box;
+  padding-top: 35px;
+  padding-left: 35px;
+}
+
+.terms-ql-edit--content h2{
+  color: var(--gray-3, #828282);
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.terms-ql-edit--content > ul > li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.terms-ql-edit--content > ul > li > h2 {
+  width: 105px;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+
+  color: #828282;
+}
+.terms-ql-edit--content > ul > li > .input-text {
+  padding: 12px 0 12px 20px;
+
+  width: 1280px;
+  height: 47px;
+
+  background: none;
+  /* Gray 5 */
+
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #000000;
+  box-sizing: border-box;
+
+  outline: none;
+}
+.terms-ql-edit--content > ul > li > .input-radio {
+  margin: 0;
+  padding: 0;
+  width: 22px;
+  height: 22px;
+  margin-right: 5px;
+}
+.terms-ql-edit--content > ul > li > .input-radio:checked,
+.terms-ql-edit--content > ul > li > .input-radio:active {
+  accent-color: #000000;
+}
+.terms-ql-edit--content > ul > li > span {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+  /* identical to box height */
+
+  /* Black */
+
+  color: #222222;
+  margin-right: 40px;
+}
+.terms-ql-edit--content .filebox label {
+  width: 92px;
+  height: 43px;
+
+  /* Blue 1 */
+
+  background: #2f80ed;
+  border-radius: 4px;
+
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+
+  color: #ffffff;
+}
+.terms-ql-edit--content #attachFile .file-preview {
+  width: 186px;
+  height: 43px;
+
+  border: 1px solid #000000;
+  border-radius: 48px;
+}
+.terms-ql-edit--content #attachFile .file-preview > h2 {
+  font-size: 16px;
+  line-height: 19px;
+}
+.terms-ql-edit--content #attachFile .file-preview > button {
+  background-size: 11.08px 11.08px;
+}
+.terms-ql-edit--content .img-preview-title {
+  align-self: flex-start;
+}
+.terms-ql-edit--content .img-preivew {
+  box-sizing: border-box;
+
+  width: 290px;
+  height: 197px;
+
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+
+  margin-top: 10px;
+}
+.terms-ql-edit--content img {
+  width: 290px;
+  height: 197px;
+  object-fit: contain;
+}
+
+.terms-ql-edit--content > textarea {
+  padding: 20px;
+  gap: 10px;
+
+  width: 98%;
+  height: 462px;
+
+  background: #ffffff;
+  /* Gray 5 */
+
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #000000;
+  box-sizing: border-box;
+  resize: none;
+  outline: none;
+}

@@ -1,0 +1,104 @@
+.admin-auction {
+  padding: 0 80px;
+  width: calc(1670px - 160px);
+}
+.admin-auction-container {
+  margin-bottom: 162px;
+}
+.ad-auction--header {
+  padding-top: 40px;
+  padding-bottom: 20px;
+  height: 54px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.ad-auction--header > .ad-general-button {
+  width: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.ad-auction--header > h1 {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 35px;
+
+  color: #222222;
+}
+.admin-auction .admin-table-item {
+  height: 162px;
+}
+.admin-auction .admin-table-item a {
+  display: flex;
+  flex-direction: row;
+}
+.admin-auction .admin-table-header li:first-child,
+.admin-auction .admin-table-item li:first-child {
+  width: 80px;
+}
+.admin-auction .admin-table-header li:nth-child(2),
+.admin-auction .admin-table-item a li:nth-child(1) {
+  width: 100px;
+}
+.admin-auction .admin-table-header li:nth-child(3),
+.admin-auction .admin-table-item a li:nth-child(2) {
+  width: 220px;
+}
+
+.admin-auction .admin-table-header li:nth-child(4),
+.admin-auction .admin-table-item a li:nth-child(3) {
+  width: 200px;
+}
+.admin-auction .admin-table-header li:nth-child(5),
+.admin-auction .admin-table-item a li:nth-child(4) {
+  width: 200px;
+}
+.admin-auction .admin-table-header li:nth-child(6),
+.admin-auction .admin-table-item a li:nth-child(5) {
+  width: 240px;
+}
+.admin-auction .admin-table-header li:nth-child(7),
+.admin-auction .admin-table-item a li:nth-child(6) {
+  width: 240px;
+}
+.admin-auction .admin-table-header li:nth-child(8),
+.admin-auction .admin-table-item a li:nth-child(7) {
+  width: 230px;
+}
+
+.admin-auction .ad-general-table {
+  height: 1199px;
+}
+.admin-auction .ad-general-table .page-slider {
+  height: 1140px;
+  padding-top: 0;
+}
+.admin-auction .admin-table-item a li:nth-child(2) > img {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #bdbdbd;
+  object-fit: contain;
+}
+.admin-auction .sealed-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: url('../../../assets/admin-check-blue.png') no-repeat center;
+  background-size: contain;
+}
+.admin-auction .admin-table-header li,
+.admin-auction .admin-table-item li {
+  border-right: none;
+}
+.admin-auction .ad-general-table .page-slider .slick-dots {
+  top: 1185px;
+}
+.admin-auction .ad-general-table .page-slider__list .slick-first,
+.admin-auction .ad-general-table .page-slider__list .slick-last,
+.admin-auction .ad-general-table .page-slider__list .slick-prev,
+.admin-auction .ad-general-table .page-slider__list .slick-next {
+  top: 1210px;
+}

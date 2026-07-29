@@ -1,0 +1,43 @@
+.admin-business {
+  width: 1510px;
+  padding: 0 80px;
+  margin: 0;
+}
+.admin-business .container {
+  margin: 0;
+}
+
+.admin-business .admin-table-item {
+  height: 160px;
+}
+.admin-business .admin-table-header li:first-child,
+.admin-business .admin-table-item li:first-child {
+  width: 130px;
+}
+.admin-business .admin-table-header li:nth-child(2),
+.admin-business .admin-table-item li:nth-child(2) {
+  width: 300px;
+}
+.admin-business .admin-table-header li:nth-child(3),
+.admin-business .admin-table-item li:nth-child(3) {
+  width: 157px;
+}
+.admin-business .admin-table-header li:nth-child(4),
+.admin-business .admin-table-item li:nth-child(4) {
+  width: 500px;
+}
+.admin-business .admin-table-header li:nth-child(5),
+.admin-business .admin-table-item li:nth-child(5) {
+  width: 500px;
+}
+
+.admin-table-item .onlyImge {
+  height: 170px !important;
+}
+.admin-business .check-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: url('../../../assets/admin-check-icon.png') no-repeat center;
+  background-size: contain;
+}

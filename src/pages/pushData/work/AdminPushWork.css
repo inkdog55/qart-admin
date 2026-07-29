@@ -1,0 +1,1032 @@
+
+.ma-work-add {
+  height: 100%;
+  min-width: 1920rem;
+}
+.ma-work-add .search {
+  display: none;
+}
+.ma-work-add .section-header {
+  background: #fbfbfb;
+}
+.ma-work-add .section-header h3 {
+  height: 100rem;
+
+  font-size: 32rem;
+  line-height: 46rem;
+
+  color: #222222;
+}
+.ma-work-add-content {
+  width: 1378rem;
+  box-sizing: border-box;
+  border: 1rem solid #e0e0e0;
+  border-top: none;
+  border-bottom: none;
+
+  min-height: 1966rem;
+  height: calc(100% - 347rem - 455rem);
+}
+
+.ma-sub-img-container {
+  display: flex;
+    flex-wrap: wrap;
+    width: 550px;
+    height: 100%;
+    gap: 30rem;
+}
+
+.image-button {
+  position: absolute;
+  cursor: pointer;
+
+  width: 322rem;
+  height: 322rem;
+  background: url('../../../assets/icon_plus.png') no-repeat center;
+  background-size: 65rem 65rem;
+  border: 1rem solid #bdbdbd;
+  box-sizing: border-box;
+}
+
+.ma-work-add h2 {
+  width: 387rem;
+  height: 72rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24rem;
+  line-height: 35rem;
+  color: #222222;
+}
+
+.ma-edit-image {
+  height: 448rem;
+  box-sizing: border-box;
+  border-bottom: 1rem solid #e0e0e0;
+}
+.ma-edit-image-02 {
+  height: auto;
+
+  box-sizing: border-box;
+  border-bottom: 1rem solid #e0e0e0;
+}
+.ma-edit-image-container {
+  width: 1378rem;
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+
+  padding: 48rem 346rem 78rem 48rem;
+}
+.ma-edit-image-02 .ma-edit-image-container {
+  padding: 48rem 0;
+  padding-left: 49rem;
+}
+.ma-edit-image-container h2 {
+  padding-top: 3rem;
+}
+.ma-edit-image-container img {
+  width: 322rem;
+  height: 322rem;
+  box-sizing: border-box;
+  object-fit: contain;
+}
+.a-ex-edit-info {
+  z-index: 1;
+  /* height: 0; */
+}
+/* 못생긴 기존 input 숨기기 */
+#chooseFile-02 {
+  visibility: hidden;
+}
+.ma-edit-image .image-button {
+  position: absolute;
+  cursor: pointer;
+
+  width: 322rem;
+  height: 322rem;
+  background: url('../../../assets/icon_plus.png') no-repeat center;
+  background-size: 65rem 65rem;
+  border: 1rem solid #bdbdbd;
+  box-sizing: border-box;
+}
+
+.ma-edit-image-container .edit-photo {
+  position: absolute;
+  right: -10rem;
+  top: -10rem;
+  /* top: 37rem;
+  left: 745rem; */
+
+  width: 24rem;
+  height: 24rem;
+  z-index: 2;
+  background: url('../../../assets/img_delete.png') no-repeat center;
+  background-size: contain;
+}
+.ma-edit-image-container .ma-img-show {
+  position: absolute;
+  /* top: 48rem;
+  left: 435rem; */
+  width: 322rem;
+  height: 322rem;
+  background: #ffffff;
+  border: 1rem solid #e0e0e0;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+
+.ma-img-hide {
+  display: none;
+}
+.ma-img-tlt {
+  align-items: flex-start !important;
+}
+.ma-edit-image-02 .ma-img-tlt {
+  display: flex;
+  flex-direction: column;
+}
+.ma-img-tlt--sub {
+  display: block;
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18rem;
+  line-height: 26rem;
+  padding-top: 17rem;
+
+  color: #2f80ed;
+}
+.ma-edit-image-02 .image-button {
+  width: 161rem;
+  height: 161rem;
+  background-size: 40rem 40rem;
+}
+.ma-edit-image-02 .ma-edit-image-container .ma-img-show {
+  /* position: absolute;
+  top: 48rem;
+  left: 436rem; */
+  width: 161rem;
+  height: 161rem;
+  z-index: 1;
+}
+.ma-edit-image-02 .ma-edit-image-container .edit-photo {
+  position: absolute;
+  top: -10rem;
+  right: -10rem;
+  z-index: 2;
+}
+
+.ma-add-info li {
+  display: flex;
+  flex-direction: row;
+  padding-top: 54rem;
+}
+.ma-add-info li:first-child {
+  padding-top: 0;
+}
+.ma-add-date-mb {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.ma-add-info input {
+  width: 596rem;
+  height: 72rem;
+  background: #ffffff;
+  /* Gray 5 */
+
+  border: 1rem solid #bdbdbd;
+
+  outline: none;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #222222;
+
+  box-sizing: border-box;
+  padding-left: 24rem;
+}
+.ma-add-info input::placeholder {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #bdbdbd;
+}
+.ma-add-info .button-container {
+  width: 596rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  margin-left: -4rem;
+}
+.ma-add-info .drop-container {
+  width: 598rem;
+  height: 72rem;
+  z-index: unset;
+}
+
+.ma-add-info .drop-select {
+  width: 596rem;
+  height: 72rem;
+  box-sizing: border-box;
+  border: 1rem solid #bdbdbd;
+  color: #222222;
+}
+.ma-add-info .show-drop-list {
+  border: 1rem solid #bdbdbd;
+}
+.ma-add-info .show-drop-list li {
+  width: 590rem;
+  padding-top: 0;
+
+  box-sizing: border-box;
+  border-bottom: 1rem solid #f2f2f2;
+}
+.ma-add-info textarea {
+  box-sizing: border-box;
+
+  padding-left: 24rem;
+  padding-top: 21rem;
+  width: 596rem;
+  height: 241rem;
+
+  background: #ffffff;
+  /* Gray 5 */
+
+  border: 1rem solid #bdbdbd;
+  outline: none;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #222222;
+
+  resize: none;
+}
+.ma-add-info textarea::placeholder {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #bdbdbd;
+}
+.ma-work-add .ma-add--button {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.ma-work-add .ma-add--button button {
+  background: none;
+
+  box-sizing: border-box;
+
+  width: 290rem;
+  height: 80rem;
+
+  border: 1rem solid #000000;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24rem;
+  line-height: 35rem;
+  /* identical to box height */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Black */
+
+  color: #222222;
+
+  margin-right: 16rem;
+}
+.ma-work-add .ma-add--button button:last-child {
+  border: none;
+  background: #000000;
+  color: #ffffff;
+  margin-right: 0;
+}
+
+.ma-work-add .date-input {
+  width: 280rem !important;
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16rem;
+  line-height: 23rem;
+}
+
+.ma-add-info-01,
+.ma-add-info-02 {
+  border-top: 1rem solid #e0e0e0;
+  border-bottom: 1rem solid #e0e0e0;
+}
+.ma-add-info .container {
+  width: 1378rem;
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+  box-sizing: border-box;
+  padding: 48rem 346rem 48rem 49rem;
+}
+.ma-add-info-01 .drop-container {
+  width: 207rem;
+  height: 72rem;
+  z-index: unset;
+  margin-right: 12rem;
+}
+.ma-add-info-01 .drop-select {
+  width: 207rem;
+  height: 72rem;
+  box-sizing: border-box;
+  border: 1rem solid #bdbdbd;
+  color: #222222;
+}
+.ma-add-info-01 .show-drop-list li {
+  width: 205rem;
+}
+.ma-add-info-01 .date-input {
+  /* width: 377rem !important; */
+  font-size: 20rem;
+  line-height: 29rem;
+}
+
+.ma-info-02-input-01:before {
+  content: '원';
+}
+.ma-info-02-input {
+  display: flex;
+  flex-direction: row;
+}
+/* .ma-info-02-input input[type='text']::before {
+  content: '원';
+  width: 67rem;
+} */
+.ma-info-02-input input {
+  width: calc(596rem - 67rem);
+  border-right: none;
+}
+.ma-info-02-input span {
+  flex: none; /* 버튼을 끝에 고정*/
+  display: block;
+  width: 67rem;
+  height: 72rem;
+  border: 1rem solid #bdbdbd;
+  border-left: none;
+  box-sizing: border-box;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  color: #333333;
+}
+.ma-add-info-03 .show-drop-list li {
+  width: 593rem;
+}
+.ma-add-info-03 .filebox label,
+.ma-add-info-03 button {
+  width: 189rem;
+  height: 72rem;
+
+  background: #2f80ed;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #ffffff;
+}
+.ma-add-info-03 .upload-name {
+  width: 395rem;
+  height: 72rem;
+}
+.ma-info-03-drop-03 .drop-container {
+  width: 422rem;
+  height: 72rem;
+  z-index: unset;
+  margin-right: 12rem;
+}
+.ma-info-03-drop-03 .drop-select {
+  width: 422rem;
+  height: 72rem;
+  box-sizing: border-box;
+  border: 1rem solid #bdbdbd;
+  color: #222222;
+}
+.ma-info-03-drop-03 .show-drop-list li {
+  width: 420rem;
+}
+.ma-info-03-drop-03 button {
+  width: 162rem;
+
+  background: #bdbdbd;
+}
+.ma-work-add .ma-add--button {
+  box-sizing: border-box;
+  position: relative;
+  z-index: 0;
+}
+.ma-work-add .ma-add--button .container {
+  position: relative;
+  width: 1378rem;
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+  padding-top: 120rem;
+  padding-bottom: 133rem;
+  z-index: 0;
+}
+
+@media (max-width: 480px) {
+  .ma-work-add {
+    height: 100%;
+    min-width: 360rem;
+  }
+  .ma-work-add .search {
+    display: block;
+    min-width: 360rem;
+    height: 51rem;
+  }
+  .ma-work-add .search__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border: none;
+    width: 360rem;
+    padding: 0 20rem;
+  }
+  .ma-work-add .search__container > h2 {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16rem;
+    line-height: 19rem;
+    color: #ffffff;
+    margin-bottom: 0;
+  }
+
+  .ma-work-add .section-header {
+    background: #fbfbfb;
+  }
+  .ma-work-add .section-header h3 {
+    height: 51rem;
+
+    font-size: 16rem;
+    line-height: 19rem;
+  }
+
+  .ma-work-add h2 {
+    width: inherit;
+    height: inherit;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12rem;
+    line-height: 16rem;
+    color: #222222;
+    margin-bottom: 12rem;
+  }
+
+  .ma-add-info li {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20rem;
+  }
+  .ma-add-info li:first-child {
+    padding-top: 0;
+  }
+  .ma-add-info input {
+    width: 312rem;
+    height: 40rem;
+    background: #ffffff;
+    /* Gray 5 */
+
+    border: 1rem solid #bdbdbd;
+
+    outline: none;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14rem;
+    line-height: 19rem;
+
+    color: #222222;
+    border-radius: 0;
+    box-sizing: border-box;
+    padding-left: 12rem;
+  }
+  .ma-add-info input::placeholder {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14rem;
+    line-height: 19rem;
+
+    color: #bdbdbd;
+  }
+  .ma-add-info .button-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+  .ma-add-info .drop-container {
+    width: 312rem;
+    height: 40rem;
+    z-index: unset;
+  }
+
+  .ma-add-info .drop-select {
+    width: 312rem;
+    height: 40rem;
+    box-sizing: border-box;
+    border: 1rem solid #bdbdbd;
+    color: #222222;
+  }
+  .ma-add-info .show-drop-list {
+    display: none;
+  }
+
+  .ma-add-info textarea {
+    box-sizing: border-box;
+
+    padding-left: 12rem;
+    padding-top: 12rem;
+    width: 312rem;
+    height: 140rem;
+
+    background: #ffffff;
+    /* Gray 5 */
+
+    border: 1rem solid #bdbdbd;
+    outline: none;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-size: 14rem;
+    line-height: 19rem;
+
+    color: #222222;
+    border-radius: 0;
+    resize: none;
+    margin-bottom: 24rem;
+  }
+  .ma-add-info textarea::placeholder {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14rem;
+    line-height: 19rem;
+
+    color: #bdbdbd;
+  }
+
+  .ma-work-add .ma-add--button {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+  .ma-work-add .ma-add--button button {
+    background: none;
+
+    box-sizing: border-box;
+
+    width: 155rem;
+    height: 48rem;
+
+    border: 1rem solid #000000;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16rem;
+    line-height: 23rem;
+    /* identical to box height */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Black */
+
+    color: #222222;
+
+    margin-right: 9rem;
+  }
+
+  .ma-work-add .date-input {
+    width: 280rem !important;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16rem;
+    line-height: 23rem;
+  }
+
+  .ma-add-info-01,
+  .ma-add-info-02 {
+    border-bottom: 4rem solid #ebebeb;
+  }
+  .ma-add-info .container {
+    width: 360rem;
+    border: none;
+    box-sizing: border-box;
+    padding: 0 24rem;
+  }
+  .ma-add-info-01 .drop-container {
+    width: 150rem;
+    height: 40rem;
+    z-index: unset;
+    margin-right: 8rem;
+  }
+  .ma-add-info-01 .drop-select {
+    width: 150rem;
+    height: 40rem;
+    box-sizing: border-box;
+    border: 1rem solid #bdbdbd;
+    color: #222222;
+  }
+
+  .ma-add-info-01 .date-input {
+    width: 154rem !important;
+    font-size: 14rem;
+    line-height: 19rem;
+  }
+
+  .ma-add-info-02 .container,
+  .ma-add-info-03 .container {
+    padding-top: 20rem;
+    padding-bottom: 20rem;
+  }
+  .ma-add-info-02 li {
+    padding-top: 8rem;
+  }
+  .ma-add-info-02 li:last-child > h2 {
+    display: none;
+  }
+  .ma-info-02-input-01:before {
+    content: '원';
+  }
+  .ma-info-02-input {
+    display: flex;
+    flex-direction: row;
+  }
+  /* .ma-info-02-input input[type='text']::before {
+    content: '원';
+    width: 67rem;
+  } */
+  .ma-info-02-input input {
+    width: calc(312rem);
+    border-right: 1rem solid #bdbdbd;
+  }
+
+  .ma-info-02-input span {
+    display: none;
+  }
+  .ma-add-info-03 .show-drop-list li {
+    width: 593rem;
+  }
+  .ma-add-info-03 .filebox label,
+  .ma-add-info-03 button {
+    width: 109rem;
+    height: 40rem;
+
+    background: #2f80ed;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14rem;
+    line-height: 19rem;
+
+    color: #ffffff;
+    margin-right: 8rem;
+  }
+  .ma-add-info-03 .upload-name {
+    width: 195rem;
+    height: 40rem;
+    border: 1rem solid #bdbdbd;
+  }
+  .ma-info-03-drop-03 .drop-container {
+    width: 222rem;
+    height: 40rem;
+    z-index: unset;
+    margin-right: 4rem;
+  }
+  .ma-info-03-drop-03 .drop-select {
+    width: 222rem;
+    height: 40rem;
+    box-sizing: border-box;
+    border: 1rem solid #bdbdbd;
+    color: #222222;
+  }
+
+  .ma-info-03-drop-03 button {
+    width: 86rem;
+
+    background: #bdbdbd;
+    margin-right: 0;
+  }
+
+  .ma-work-add .ma-add--button .container {
+    width: 360rem;
+    border: none;
+    display: flex;
+    flex-direction: row;
+
+    padding: 0 20rem;
+    box-sizing: border-box;
+    padding-top: 14rem;
+    padding-bottom: 20rem;
+  }
+  .ma-edit-image-container h2 {
+    padding-top: 0;
+  }
+  .ma-edit-image {
+    height: inherit;
+    box-sizing: border-box;
+    border: none;
+  }
+  .ma-edit-image-02 {
+    height: inherit;
+
+    box-sizing: border-box;
+    border: none;
+  }
+  .ma-edit-image-02 .ma-img-tlt {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  .ma-img-tlt--sub {
+    display: inline;
+    padding-top: 0;
+    font-size: 10rem;
+    line-height: 14rem;
+    margin-left: 4rem;
+  }
+  .ma-edit-image-container {
+    width: 360rem;
+    border: none;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+
+    padding: 0 24rem;
+    padding-top: 18rem;
+  }
+  .ma-edit-image-02 .ma-edit-image-container {
+    padding: 0 24rem;
+  }
+
+  .ma-edit-image-02 form,
+  .ma-edit-image form {
+    height: 121rem;
+  }
+  .ma-edit-image-02 .button,
+  .ma-edit-image .button {
+    height: 101rem;
+    margin-bottom: 0;
+  }
+
+  .ma-edit-image .image-button,
+  .ma-edit-image-02 .image-button {
+    width: 101rem;
+    height: 101rem;
+    margin-bottom: 0;
+    background-size: 20rem 20rem;
+  }
+  .ma-edit-image-02 .ma-edit-image-container .edit-photo,
+  .ma-edit-image-container .edit-photo {
+    top: 40rem;
+    left: 113rem;
+
+    width: 16rem;
+    height: 16rem;
+
+    background: url('../../../assets/img_delete.png') no-repeat center;
+    background-size: contain;
+  }
+  .ma-edit-image-02 .ma-edit-image-container .ma-img-show,
+  .ma-edit-image-container .ma-img-show {
+    top: 49rem;
+    left: 20rem;
+
+    width: 101rem;
+    height: 101rem;
+    background: #ffffff;
+    border: 1rem solid #bdbdbd;
+  }
+  .ma-edit-image-02 .ma-edit-image-container .edit-photo {
+    top: 22rem;
+  }
+  .ma-edit-image-02 .ma-edit-image-container .ma-img-show {
+    top: 31rem;
+  }
+}
+
+.excel {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 162rem;
+  background: #bdbdbd;
+  height: 72rem;
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+  color: #ffffff;
+}
+
+
+.history-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 592rem;
+  height: 61rem;
+
+  background: #fbfbfb;
+
+  margin-bottom: 4rem;
+}
+.history-item > h4 {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #222222;
+
+  padding-left: 20rem;
+}
+.history-item > button {
+  width: 64rem;
+  background: url('../../../assets/icon-x-black.png') no-repeat center;
+  background-size: 14rem 14rem;
+}
+
+
+.main-image-container {
+  width: 322rem;
+  height: 322rem;
+  position: relative;
+}
+.sub-image-container {
+  width: 161rem;
+  height: 161rem;
+  margin-right: 24rem;
+  position: relative;
+}
+#chooseFile-03 {
+  visibility: hidden;
+}
+#chooseFile-04 {
+  visibility: hidden;
+}
+#chooseFile-05 {
+  visibility: hidden;
+}
+#chooseFile-06 {
+  visibility: hidden;
+}
+.ma-work-edit .ma-add-info .container {
+  padding-right: 0;
+}
+.ma-work-edit .ma-add--button .container {
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+}
+.ma-work-edit .ma-info-03-drop-03 .drop-select,
+.ma-work-edit .ma-info-03-drop-03 .drop-container {
+  width: 596rem;
+}
+.ma-work-edit .ma-info-03-drop-03 .show-drop-list {
+  width: 545rem;
+  height: 391rem;
+  overflow: scroll;
+  background: #ffffff;
+  padding: 26rem 24rem;
+}
+.ma-work-edit .ma-info-03-drop-03 .show-drop-list li {
+  width: 100%;
+  height: 30rem;
+  font-size: 20rem;
+  line-height: 29rem;
+  margin-bottom: 16rem;
+  border-bottom: 0;
+}
+.history-container {
+  padding-top: 12rem !important;
+}
+.excel {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 162rem;
+  background: #bdbdbd;
+  height: 72rem;
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+  color: #ffffff;
+}
+.history-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 592rem;
+  height: 61rem;
+
+  background: #fbfbfb;
+
+  margin-bottom: 4rem;
+}
+.history-item > h4 {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #222222;
+
+  padding-left: 20rem;
+}
+.history-item > button {
+  width: 64rem;
+  background: url('../../../assets/icon-x-black.png') no-repeat center;
+  background-size: 14rem 14rem;
+}
+@media (max-width: 480px) {
+  .main-image-container {
+    height: inherit;
+  }
+  .excel {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 86rem;
+    background: #bdbdbd;
+    margin-right: 0;
+    height: 40rem;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14rem;
+    line-height: 19rem;
+    color: #ffffff;
+  }
+}
+

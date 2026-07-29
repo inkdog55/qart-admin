@@ -1,0 +1,286 @@
+.admin-general {
+  width: 1510px;
+  padding: 0 80px;
+  margin: 0;
+}
+.admin-general .container {
+  margin: 0;
+}
+.ad-general-button {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  padding-top: 61px;
+  padding-bottom: 20px;
+}
+.ad-general-button button {
+  width: 120px;
+  height: 54px;
+
+  background: #2f80ed;
+  border-radius: 8px;
+
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 27px;
+
+  color: #ffffff;
+  margin-right: 8px;
+}
+.ad-general-button > button:last-child {
+  margin-right: 0;
+}
+.ad-general-table {
+  width: 1510px;
+  height: 708px;
+
+  background: #ffffff;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+}
+.admin-table-header {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 58px;
+
+  background: #2b2e3f;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+.admin-table-header li {
+  font-weight: 700;
+  color: #ffffff;
+  border-right: 1px solid #ffffff;
+}
+.ad-general-table li {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+
+  font-size: 16px;
+  line-height: 23px;
+  text-align: center;
+
+  /* White */
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.admin-general .admin-table-item a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.admin-general .admin-table-item a li {
+  height: 100%;
+}
+.admin-general .admin-table-header li:first-child,
+.admin-general .admin-table-item li:first-child {
+  width: 150px;
+}
+.admin-general .admin-table-header li:nth-child(2),
+.admin-general .admin-table-item li:nth-child(2),
+.admin-artist .admin-table-item a li:nth-child(1) {
+  width: 102px;
+}
+.admin-general .admin-table-header li:nth-child(3),
+.admin-general .admin-table-item li:nth-child(3),
+.admin-artist .admin-table-item a li:nth-child(2) {
+  width: 357px;
+  /*white-space: nowrap;*/
+  /*overflow: hidden;*/
+  /*text-overflow: ellipsis;*/
+}
+.admin-general .admin-table-header li:nth-child(4),
+.admin-general .admin-table-item li:nth-child(4),
+.admin-artist .admin-table-item a li:nth-child(3) {
+  width: 155px;
+}
+.admin-general .admin-table-header li:nth-child(5),
+.admin-general .admin-table-item li:nth-child(5),
+.admin-artist .admin-table-item a li:nth-child(4) {
+  width: 219px;
+}
+.admin-general .admin-table-header li:nth-child(6),
+.admin-general .admin-table-item li:nth-child(6),
+.admin-artist .admin-table-item a li:nth-child(5) {
+  width: 140px;
+}
+.admin-general .admin-table-header li:nth-child(7),
+.admin-general .admin-table-item li:nth-child(7),
+.admin-artist .admin-table-item a li:nth-child(6) {
+  width: 240px;
+}
+.admin-general .admin-table-header li:nth-child(8),
+.admin-general .admin-table-item li:nth-child(8),
+.admin-artist .admin-table-item a li:nth-child(7) {
+  width: 239px;
+  border-right: none;
+}
+.ad-general-table .page-slider {
+  height: 644px;
+  padding-top: 0;
+}
+.ad-general-table .page-slider__list {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+.admin-table-item {
+  display: flex !important;
+  flex-direction: row;
+  height: 65px;
+  border-top: 1px solid #bdbdbd;
+  box-sizing: border-box;
+}
+
+.admin-table-item li {
+  font-weight: 400;
+  color: #000000;
+  border-right: 1px solid #bdbdbd;
+}
+.ad-general-table .login-option__check {
+  margin-right: 0;
+  width: 20px;
+  height: 20px;
+}
+.ad-general-table .slick-dots-container {
+  width: 440px;
+  height: 40.45px;
+}
+.ad-general-table .page-slider .slick-dots {
+  top: 705px;
+  height: 40.45px;
+}
+.ad-general-table .page-slider .slick-dots li {
+  background: #ffffff;
+  width: 36.63px;
+  height: 40.45px;
+  height: 100%;
+  margin-right: 6.37px;
+}
+.ad-general-table .page-slider .dots-number {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20.2268px;
+  line-height: 29px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  color: #d8d8d8;
+}
+.ad-general-table .page-slider .slick-dots li.slick-active {
+  background: #000000;
+}
+.ad-general-table .page-slider .slick-dots li.slick-active .dots-number {
+  color: #ffffff;
+}
+.ad-general-table .page-slider__list .slick-first,
+.ad-general-table .page-slider__list .slick-last,
+.ad-general-table .page-slider__list .slick-prev,
+.ad-general-table .page-slider__list .slick-next {
+  background: #e5e7e8;
+  width: 36.63px;
+  height: 40.45px;
+
+  top: 725px;
+  left: 480px;
+}
+.ad-general-table .page-slider__list .slick-next {
+  left: calc(480px + 510px);
+}
+.ad-general-table .page-slider__list .slick-first {
+  left: calc(480px - 40px);
+}
+
+.ad-general-table .page-slider__list .slick-last {
+  left: calc(480px + 510px + 40px);
+}
+.ad-general-table .page-slider__list .slick-first:before,
+.ad-general-table .page-slider__list .slick-last:before,
+.ad-general-table .page-slider__list .slick-prev:before,
+.ad-general-table .page-slider__list .slick-next:before {
+  width: 36.63px;
+  height: 40.45px;
+
+  background-size: 36.63px 40.45px;
+}
+
+/* 토글 스위치 w3school */
+/* 토글 스위치 w3school */
+/* 토글 스위치 w3school */
+/* 토글 스위치 w3school */
+
+/* The switch - the box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}

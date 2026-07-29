@@ -1,0 +1,70 @@
+.admin-platformq .admin-table-header li:first-child,
+.admin-platformq .admin-table-item li:first-child {
+  width: 80px;
+}
+.admin-platformq .admin-table-header li:nth-child(2),
+.admin-platformq .admin-table-item li:nth-child(2) {
+  width: 200px;
+}
+.admin-platformq .admin-table-header li:nth-child(3),
+.admin-platformq .admin-table-item li:nth-child(3) {
+  width: 320px;
+}
+
+.admin-platformq .admin-table-header li:nth-child(4),
+.admin-platformq .admin-table-item li:nth-child(4) {
+  width: 600px;
+}
+.admin-platformq .admin-table-header li:nth-child(5),
+.admin-platformq .admin-table-item li:nth-child(5) {
+  width: 300px;
+}
+
+
+
+
+
+
+
+
+.admin-qtalk-post--content > ul > li > .input-text {
+  padding: 12px 0 12px 20px;
+
+  width: 1280px;
+  height: 47px;
+
+  background: none;
+  /* Gray 5 */
+
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 23px;
+
+  color: #000000;
+  box-sizing: border-box;
+
+  outline: none;
+}
+
+.admin-qtalk-post--content > ul > li > h2 {
+  width: 105px;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+
+  color: #828282;
+}
+
+.admin-qtalk-post--content > ul > li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 30px;
+}

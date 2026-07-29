@@ -1,0 +1,362 @@
+.sign-general {
+  width: 100%;
+  min-height: 100%;
+  min-width: 1920rem;
+}
+.sign-general-container {
+  width: 1378rem;
+  min-height: calc(100% - 100rem- 455rem);
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+.general-content {
+  padding-top: 89rem;
+  width: 596rem;
+
+  text-align-last: left;
+}
+
+.general-title {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+  color: #222222;
+
+  padding-bottom: 16rem;
+}
+.general-input-container {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+
+  padding-bottom: 28rem;
+}
+.general-input-container button {
+  width: 115rem;
+  height: 56rem;
+
+  background: #e0e0e0;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16rem;
+  line-height: 23rem;
+
+  color: #222222;
+
+  text-align: center;
+
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  border: none;
+
+  margin-left: 16rem;
+}
+.general-input-container button:active {
+  background: #2f80ed;
+  color: #ffffff;
+}
+.general-input-num {
+  width: 490rem;
+  height: 56rem;
+
+  background: #ffffff;
+
+  border: 1rem solid #cccccc;
+  box-sizing: border-box;
+
+  padding-left: 20rem;
+  outline: none;
+  font-size: 16rem;
+  line-height: 23rem;
+  border-radius: 0;
+}
+.general-input-num:focus,
+.general-input-num:valid {
+  border: 1rem solid #222222;
+}
+.general-password {
+  width: 100%;
+  height: 56rem;
+
+  display: flex;
+  flex-direction: row;
+
+  padding-bottom: 28rem;
+}
+.general-password .general-password-input {
+  padding: 0;
+  width: calc(100% - 60rem);
+  height: 56rem;
+
+  box-sizing: content-box;
+
+  border: 1rem solid #cccccc;
+  border-right: none;
+
+  box-sizing: border-box;
+
+  padding-left: 20rem;
+  outline: none;
+  font-size: 16rem;
+  line-height: 23rem;
+  border-radius: 0;
+}
+.general-password .general-password-input:focus,
+.general-password .general-password-input:valid {
+  border: 1rem solid #222222;
+  border-right: none;
+}
+.general-password .password__icon {
+  display: block;
+  width: 60rem;
+  height: 100%;
+  background: url('../../../assets/password.png') no-repeat center;
+  background-size: 18.33rem 15.96rem;
+
+  border: 1rem solid #cccccc;
+  border-left: none;
+  box-sizing: border-box;
+}
+.general-password .general-password-input:focus + .password__icon,
+.general-password .general-password-input:valid + .password__icon {
+  border: 1rem solid #222222;
+  border-left: none;
+}
+.general-input {
+  padding: 0;
+  width: 100%;
+  height: 56rem;
+
+  background: #ffffff;
+
+  border: 1rem solid #cccccc;
+  box-sizing: border-box;
+
+  padding-left: 20rem;
+  outline: none;
+  font-size: 16rem;
+  line-height: 23rem;
+
+  margin-bottom: 28rem;
+  border-radius: 0;
+}
+.mb-8 {
+  margin-bottom: 8rem !important;
+}
+.general-input:focus,
+.general-input:valid {
+  border: 1rem solid #222222;
+}
+.general-input-num::-webkit-input-placeholder,
+.general-input::-webkit-input-placeholder,
+.general-password-input::-webkit-input-placeholder {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  color: #bdbdbd;
+}
+.general-option {
+  width: 596rem;
+  padding-top: 68rem;
+  padding-bottom: 36rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.general-option .login-option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  padding-bottom: 12rem;
+}
+.general-option .login-option__check {
+  display: inline-block;
+  width: 24rem;
+  height: 24rem;
+  background: url('../../../assets/login_check.png') no-repeat center;
+  background-size: contain;
+
+  margin-right: 11rem;
+}
+.option-text {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 29rem;
+
+  color: #bdbdbd;
+}
+input[type='checkbox']:checked ~ .option-text {
+  color: #333333;
+}
+.general-next {
+  display: flex;
+  flex-direction: row;
+
+  padding-bottom: 139rem;
+}
+.general-next button {
+  width: 290rem;
+  height: 80rem;
+  left: 658rem;
+  top: 730rem;
+
+  border: 1rem solid #000000;
+
+  margin-right: 16rem;
+
+  background: #ffffff;
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24rem;
+  line-height: 35rem;
+  color: #222222;
+}
+.general-next button.general-next-button {
+  margin-right: 0;
+  background: #000000;
+  color: #ffffff;
+}
+@media (max-width: 480px) {
+  .sign-general {
+    width: 100%;
+    min-width: 360rem;
+    /* height: 100%; */
+  }
+  .sign-general-container {
+    width: 360rem;
+    min-height: calc(100% - 63rem - 322rem);
+    border: none;
+  }
+  .general-content {
+    padding-top: 24rem;
+    width: 319rem;
+  }
+  .general-title {
+    font-size: 16rem;
+    line-height: 22rem;
+
+    padding-bottom: 12rem;
+  }
+  .general-input-container {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+
+    padding-bottom: 28rem;
+  }
+  .general-input-container button {
+    width: 79rem;
+    height: 42rem;
+
+    background: #e0e0e0;
+
+    font-size: 12rem;
+    line-height: 17rem;
+
+    margin-left: 4rem;
+  }
+  .general-input-num {
+    width: 236rem;
+    height: 42rem;
+
+    background: #ffffff;
+
+    border: 1rem solid #cccccc;
+    box-sizing: border-box;
+
+    padding-left: 12rem;
+    font-size: 12rem;
+    line-height: 17rem;
+  }
+  .general-input-num:focus {
+    border: 1rem solid #222222;
+  }
+  .general-password {
+    height: 42rem;
+  }
+  .general-password .general-password-input {
+    padding: 0;
+    width: calc(100% - 60rem);
+    height: 42rem;
+
+    padding-left: 12rem;
+    font-size: 12rem;
+    line-height: 17rem;
+  }
+  .general-password .password__icon {
+    display: block;
+    width: 60rem;
+    height: 42rem;
+    background: url('../../../assets/password.png') no-repeat center;
+    background-size: 12.83rem 11.17rem;
+  }
+  .general-input {
+    padding: 0;
+    width: 100%;
+    height: 42rem;
+
+    background: #ffffff;
+
+    border: 1rem solid #cccccc;
+    box-sizing: border-box;
+
+    padding-left: 12rem;
+    font-size: 12rem;
+    line-height: 17rem;
+
+    margin-bottom: 28rem;
+  }
+  .general-option {
+    width: 319rem;
+    padding-top: 4rem;
+    padding-bottom: 16rem;
+  }
+  .general-option .login-option {
+    padding-bottom: 8rem;
+  }
+  .general-option .login-option__check {
+    display: inline-block;
+    width: 12rem;
+    height: 12rem;
+    background: url('../../../assets/login_check.png') no-repeat center;
+    background-size: contain;
+
+    margin-right: 8rem;
+  }
+  .option-text {
+    font-size: 10rem;
+    line-height: 14rem;
+  }
+  .general-next {
+    padding-bottom: 221rem;
+  }
+  .general-next button {
+    width: 155rem;
+    height: 54rem;
+
+    margin-right: 9rem;
+
+    font-size: 18rem;
+    line-height: 26rem;
+  }
+}

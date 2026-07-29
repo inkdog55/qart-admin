@@ -1,0 +1,153 @@
+/* .admin-popup {
+  padding: 0 80px;
+  width: calc(1670px - 160px);
+}
+
+.admin-popup--header {
+  padding-top: 40px;
+  padding-bottom: 20px;
+  height: 54px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-popup--header > h1 {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 35px;
+
+  color: #222222;
+  padding-bottom: 12px;
+}
+
+.admin-popup--header > .ad-general-button {
+  width: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.admin-popup .admin-table-item {
+  height: 65px;
+}
+
+.admin-popup .admin-table-item a {
+  display: flex;
+  flex-direction: row;
+}
+
+.admin-popup .admin-table-header li:nth-child(1),
+.admin-popup .admin-table-item li:nth-child(1) {
+  width: 81px;
+}
+.admin-popup .admin-table-header li:nth-child(2),
+.admin-popup .admin-table-item li:nth-child(2) {
+  width: 1510px;
+}
+.admin-popup .admin-table-header li:nth-child(3),
+.admin-popup .admin-table-item li:nth-child(3) {
+  width: 373px;
+  border-right: none;
+} */
+
+.admin-popup {
+  padding: 0 80px;
+  width: calc(1670px - 160px);
+}
+.admin-popup--header {
+  margin-top: 80px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.admin-popup--info > h1 {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 35px;
+
+  color: #222222;
+  padding-bottom: 12px;
+}
+.admin-popup--info > h2 {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 27px;
+
+  color: #000000;
+}
+.admin-popup--info > h2 > .color-blue {
+  color: #2f80ed;
+}
+.admin-popup--button {
+  display: flex;
+  flex-direction: row;
+}
+.admin-popup--button > button {
+  width: 54px;
+  height: 54px;
+
+  border: 1px solid #000000;
+  background: none;
+}
+.admin-popup--button > button:first-child {
+  background: url('../../../assets/admin-up-icon.png') no-repeat center;
+  background-size: 24px 26.8px;
+  margin-right: 8px;
+}
+.admin-popup--button > button:last-child {
+  background: url('../../../assets/admin-down-icon.png') no-repeat center;
+  background-size: 24px 26.8px;
+}
+.admin-popup .admin-table-item {
+  height: 65px;
+}
+.admin-popup .admin-table-item a {
+  display: flex;
+  flex-direction: row;
+}
+.admin-popup .admin-table-header li:first-child,
+.admin-popup .admin-table-item li:first-child {
+  /*width: 51px;*/
+  width: 200px;
+}
+.admin-popup .admin-table-header li:nth-child(2),
+.admin-popup .admin-table-item a li:nth-child(1) {
+  /*width: 102px;*/
+  width: 800px;
+}
+.admin-popup .admin-table-header li:nth-child(3),
+.admin-popup .admin-table-item a li:nth-child(2) {
+  /*width: 376px;*/
+  width: 500px;
+  border-right: none;
+}
+
+.admin-popup .admin-table-header li:nth-child(4),
+.admin-popup .admin-table-item a li:nth-child(3) {
+  width: 361px;
+}
+.admin-popup .admin-table-header li:nth-child(5),
+.admin-popup .admin-table-item a li:nth-child(4) {
+  width: 320px;
+}
+.admin-popup .admin-table-header li:nth-child(6),
+.admin-popup .admin-table-item a li:nth-child(5) {
+  width: 295px;
+  border-right: none;
+}
+.admin-popup .ad-general-table {
+  height: 708px;
+}
+.admin-popup .ad-general-table .page-slider {
+  height: 712px;
+  padding-top: 0;
+}

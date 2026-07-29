@@ -1,0 +1,100 @@
+.admin-work-list {
+  padding: 0 80px;
+  width: calc(1670px - 160px);
+}
+.admin-work-list-container {
+  margin-bottom: 162px;
+}
+.ad-work-list--header {
+  padding-top: 40px;
+  padding-bottom: 20px;
+  height: 54px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.ad-work-list--header > .ad-general-button {
+  width: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.ad-work-list--header > h1 {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 35px;
+
+  color: #222222;
+}
+.admin-work-list .admin-table-item {
+  height: 162px;
+}
+.admin-work-list .admin-table-header li:first-child,
+.admin-work-list .admin-table-item li:first-child {
+  width: 150px;
+}
+.admin-work-list .admin-table-header li:nth-child(2),
+.admin-work-list .admin-table-item li:nth-child(2) {
+  width: 200px;
+}
+.admin-work-list .admin-table-header li:nth-child(3),
+.admin-work-list .admin-table-item li:nth-child(3) {
+  width: 220px;
+}
+
+.admin-work-list .admin-table-header li:nth-child(4),
+.admin-work-list .admin-table-item li:nth-child(4) {
+  width: 200px;
+}
+.admin-work-list .admin-table-header li:nth-child(5),
+.admin-work-list .admin-table-item li:nth-child(5) {
+  width: 200px;
+}
+.admin-work-list .admin-table-header li:nth-child(6),
+.admin-work-list .admin-table-item li:nth-child(6) {
+  width: 150px;
+}
+.admin-work-list .admin-table-header li:nth-child(7),
+.admin-work-list .admin-table-item li:nth-child(7) {
+  width: 150px;
+}
+.admin-work-list .admin-table-header li:nth-child(8),
+.admin-work-list .admin-table-item li:nth-child(8) {
+  width: 230px;
+}
+
+.admin-work-list .ad-general-table {
+  height: 1199px;
+}
+.admin-work-list .ad-general-table .page-slider {
+  height: 1140px;
+  padding-top: 0;
+}
+.admin-work-list .admin-table-item li:nth-child(3) > img {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #bdbdbd;
+  object-fit: contain;
+}
+.admin-work-list .sealed-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: url('../../../assets/admin-check-blue.png') no-repeat center;
+  background-size: contain;
+}
+.admin-work-list .admin-table-header li,
+.admin-work-list .admin-table-item li {
+  border-right: none;
+}
+.admin-work-list .ad-general-table .page-slider .slick-dots {
+  top: 1185px;
+}
+.admin-work-list .ad-general-table .page-slider__list .slick-first,
+.admin-work-list .ad-general-table .page-slider__list .slick-last,
+.admin-work-list .ad-general-table .page-slider__list .slick-prev,
+.admin-work-list .ad-general-table .page-slider__list .slick-next {
+  top: 1210px;
+}

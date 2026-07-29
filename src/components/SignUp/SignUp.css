@@ -1,0 +1,219 @@
+.sign {
+  width: 100%;
+  min-width: 1920rem;
+  height: 100%;
+}
+.sign-container {
+  width: 1378rem;
+  min-height: calc(100% - 100rem - 455rem);
+  border-left: 1rem solid #e0e0e0;
+  border-right: 1rem solid #e0e0e0;
+  box-sizing: border-box;
+}
+.sign-list {
+  padding: 0 49rem;
+  padding-top: 180rem;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.sign-item {
+  display: block;
+  width: 400rem;
+  height: 519rem;
+  border: 1rem solid #e0e0e0;
+
+  box-sizing: border-box;
+  position: relative;
+}
+.sign-item__content {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.sign-item img {
+  width: 164rem;
+  height: 164rem;
+  border-radius: 50%;
+  margin-top: 126rem;
+  filter: grayscale(100%);
+}
+.sign-active {
+  border: 2rem solid #222222;
+}
+.sign-active img {
+  filter: none;
+}
+.sign-item h1 {
+  padding-top: 32rem;
+
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 28rem;
+  line-height: 38rem;
+
+  color: #222222;
+
+  text-align: center;
+}
+.sign-item span {
+  padding-top: 7rem;
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 27rem;
+
+  color: #222222;
+}
+
+.sign-item__hover {
+  display: none;
+}
+.sign-active .sign-item__hover {
+  /* 선택 경우 hover 불가 */
+  display: none !important;
+}
+.sign-item:hover .sign-item__hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.67);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.sign-item__hover span {
+  padding: 0 28rem;
+  padding-top: 8rem;
+
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20rem;
+  line-height: 27rem;
+  text-align: center;
+  color: #ffffff;
+}
+.sign-next {
+  width: 100%;
+  padding-top: 107rem;
+  padding-bottom: 94rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.sign-next button {
+  width: 509rem;
+  height: 80rem;
+  border: none;
+  background: #bdbdbd;
+
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24rem;
+  line-height: 35rem;
+  color: #ffffff;
+}
+.sign-next button:active,
+.sign-next button.active {
+  background: #000000;
+}
+@media (max-width: 480px) {
+  .sign {
+    width: 100%;
+    min-width: 360rem;
+  }
+  .sign-container {
+    width: 360rem;
+    min-height: calc(100% - 63rem - 322rem);
+    border: none;
+  }
+  .sign-list {
+    padding: 0 20rem;
+    padding-top: 40rem;
+
+    flex-direction: column;
+  }
+  .sign-item {
+    width: 320rem;
+    height: 120rem;
+    justify-content: initial;
+    margin-bottom: 12rem;
+  }
+  .sign-item:last-child {
+    margin-bottom: 0;
+  }
+  .sign-item__content {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: initial;
+  }
+  .sign-item img {
+    width: 80rem;
+    height: 80rem;
+    margin-top: 20rem;
+    margin-left: 33rem;
+  }
+  .sign-active {
+    border: 1rem solid #222222;
+  }
+  .sign-active img {
+    filter: none;
+  }
+  .sign-item section {
+    padding-left: 16rem;
+  }
+  .sign-item h1 {
+    padding-top: 39rem;
+
+    font-size: 16rem;
+    line-height: 22rem;
+    text-align: left;
+  }
+  .sign-item span {
+    padding-top: 4rem;
+    font-size: 12rem;
+    line-height: 16rem;
+  }
+
+  .sign-item__hover {
+    display: none;
+  }
+  .sign-active .sign-item__hover {
+    /* 선택 경우 hover 불가 */
+    display: none !important;
+  }
+  .sign-item:hover .sign-item__hover {
+    display: none;
+  }
+  .sign-next {
+    padding-top: 50rem;
+    padding-bottom: 24rem;
+  }
+  .sign-next button {
+    width: 320rem;
+    height: 54rem;
+    border: none;
+    background: #bdbdbd;
+
+    font-size: 18rem;
+    line-height: 26rem;
+  }
+}
